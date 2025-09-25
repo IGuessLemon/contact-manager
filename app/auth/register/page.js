@@ -94,6 +94,7 @@ export default function Register() {
 
         <div className="auth-link">
           <p>Already have an account? <Link href="/auth/login">Login</Link></p>
+          <p style={{color: "red"}}>Once you create your account you can't change the password.</p>
         </div>
       </div>
     </div>

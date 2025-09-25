@@ -67,6 +67,7 @@ export default function Login() {
 
         <div className="auth-link">
           <p>Don't have an account? <Link href="/auth/register">Sign up</Link></p>
+          <p style={{color: "red"}}>Once you create your account you can't change the password.</p>
         </div>
       </div>
     </div>

@@ -20,7 +20,7 @@ body {
 }
 
 .header {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #001366 0%, #240048 100%);
   color: white;
   padding: 1rem;
   display: flex;
@@ -216,7 +216,7 @@ body {
   align-items: center;
   justify-content: center;
   padding: 1rem;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #001366 0%, #240048 100%);
 }
 
 .auth-form {

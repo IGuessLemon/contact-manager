@@ -15,6 +15,9 @@ export default function Home() {
           <Link href="/auth/register" className="btn btn-secondary">
             Create Account
           </Link>
+          <p>
+            Developed by <a style={{textDecoration: "underline"}} href='mailto:bnlimon0@gmail.com'>Mahbub Hasan</a>
+          </p>
         </div>
       </div>
     </div>
